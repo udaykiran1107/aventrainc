@@ -1,3 +1,4 @@
+cat > .cpanel.yml << 'EOF'
 ---
 deployment:
   tasks:
@@ -5,3 +6,4 @@ deployment:
     - /bin/cp -R . $DEPLOYPATH
     - cd $DEPLOYPATH && npm install
     - cd $DEPLOYPATH && npm run build
+EOF
