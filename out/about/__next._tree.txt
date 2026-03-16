@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/ac010a1eb1f18bba.css","style"]
+:HL["/images/icon-certified.jpg","image"]
+:HL["/images/icon-deployment.jpg","image"]
+:HL["/images/icon-costs.jpg","image"]
+:HL["/images/icon-scalable.jpg","image"]
+0:{"buildId":"YWlvqJDyXJ15YOlYI4VzU","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"about","paramType":null,"paramKey":"about","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

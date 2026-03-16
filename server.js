@@ -1,4 +1,3 @@
-cat > server.js << 'EOF'
 const { createServer } = require('http');
 const { parse } = require('url');
 const next = require('next');
@@ -6,10 +5,11 @@ const next = require('next');
 const app = next({ dev: false });
 const handle = app.getRequestHandler();
 
+const PORT = process.env.PORT || 3000;
+
 app.prepare().then(() => {
   createServer((req, res) => {
     const parsedUrl = parse(req.url, true);
     handle(req, res, parsedUrl);
-  }).listen(3000);
+  }).listen(PORT);
 });
-EOF

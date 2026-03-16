@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/ac010a1eb1f18bba.css","style"]
+:HL["/images/icon-manufacturing.jpg","image"]
+:HL["/images/icon-logistics.jpg","image"]
+:HL["/images/icon-distribution.jpg","image"]
+:HL["/images/icon-healthcare.jpg","image"]
+0:{"buildId":"YWlvqJDyXJ15YOlYI4VzU","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"industries","paramType":null,"paramKey":"industries","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
